@@ -37,7 +37,7 @@ iOS Developer focused on building clean, testable Swift applications and WatchOS
 ### Swift Packages
 | Package | Description | Stack |
 |---------|-------------|-------|
-| [MyNeuroButton](https://github.com/AlvarArias/MyNeuroButton) | Customizable neumorphic button component for iOS, macOS and tvOS | SwiftUI · SPM · Cross-platform |
+| [MyNeuroUI](https://github.com/AlvarArias/MyNeuroUI) | Neumorphic SwiftUI component library: slider, segmented control, text field, cards and more, with light/dark themes and VoiceOver support | SwiftUI · SPM · Accessibility · iOS, macOS, tvOS |
 | [CallDixio](https://github.com/AlvarArias/CallDixio) | Swift package for the Lexin dictionary API (Swedish–Spanish) | Swift · URLSession · Combine · SPM |
 
 ---
